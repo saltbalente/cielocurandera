@@ -11,8 +11,8 @@ Sitio web oficial del Centro Espiritual Curandera Cielo - Servicios espirituales
 
 ## 📱 Contacto
 
-- **WhatsApp**: [+1 (424) 355-1193](https://wa.me/+14243551193?text=Bendiciones)
-- **Teléfono**: +1 (424) 355-1193
+- **WhatsApp**: [+1 (856) 592-1027](https://wa.me/+18565921027?text=Bendiciones)
+- **Teléfono**: +1 (856) 592-1027
 
 ## 🚀 Despliegue
 
